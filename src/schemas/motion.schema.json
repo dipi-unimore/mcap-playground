@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotionReading",
+  "type": "object",
+  "properties": {
+    "device_id": { "type": "string" },
+    "location": { "type": "string" },
+    "motion_detected": { "type": "boolean" }
+  },
+  "required": ["device_id", "location", "motion_detected"],
+  "additionalProperties": false
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HumidityReading",
+  "type": "object",
+  "properties": {
+    "device_id": { "type": "string" },
+    "location": { "type": "string" },
+    "value": { "type": "number", "minimum": 0, "maximum": 100 },
+    "unit": { "type": "string", "enum": ["%RH"] }
+  },
+  "required": ["device_id", "location", "value", "unit"],
+  "additionalProperties": false
+}

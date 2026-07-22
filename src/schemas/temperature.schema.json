@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TemperatureReading",
+  "type": "object",
+  "properties": {
+    "device_id": { "type": "string" },
+    "location": { "type": "string" },
+    "value": { "type": "number", "minimum": -40, "maximum": 85 },
+    "unit": { "type": "string", "enum": ["C", "F"] }
+  },
+  "required": ["device_id", "location", "value", "unit"],
+  "additionalProperties": false
+}
